@@ -1,13 +1,14 @@
 === ls -la ~ ===
-total 44
-drwxr-x--- 6 ayush ayush 4096 Dec  3 16:26 .
+total 48
+drwxr-x--- 6 ayush ayush 4096 Dec  3 16:33 .
 drwxr-xr-x 3 root  root  4096 Dec  3 16:13 ..
--rw------- 1 ayush ayush  714 Dec  3 16:26 .bash_history
+-rw------- 1 ayush ayush 3241 Dec  3 16:33 .bash_history
 -rw-r--r-- 1 ayush ayush  220 Dec  3 16:13 .bash_logout
 -rw-r--r-- 1 ayush ayush 3771 Dec  3 16:13 .bashrc
 drwxr-x--- 4 ayush ayush 4096 Dec  3 16:14 .cache
 drwxr-x--- 3 ayush ayush 4096 Dec  3 16:14 .config
 -rw-r--r-- 1 ayush ayush   57 Dec  3 16:22 .gitconfig
+-rw-r--r-- 1 ayush ayush   34 Dec  3 16:33 .gitignore
 drwxr-xr-x 2 ayush ayush 4096 Dec  3 16:14 .landscape
 -rw-r--r-- 1 ayush ayush    0 Dec  3 16:14 .motd_shown
 -rw-r--r-- 1 ayush ayush  807 Dec  3 16:13 .profile
@@ -15,15 +16,15 @@ drwxr-xr-x 8 ayush ayush 4096 Dec  3 16:29 DeveloperPortfolio
 
 === ps aux | head -10 ===
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  0.3  0.1  24228 15284 ?        Ss   16:27   0:00 /sbin/init
-root           2  0.0  0.0   3820  2520 hvc0     Sl+  16:27   0:00 /init
-root           3  0.0  0.0   3680  2216 hvc0     S+   16:27   0:00 init-watcher
-root           7  0.0  0.0   3820  2292 hvc0     Sl+  16:27   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
-root          47  0.0  0.2  42480 17348 ?        S<s  16:27   0:00 /usr/lib/systemd/systemd-journald
-systemd+      79  0.0  0.1  22416 14376 ?        Ss   16:27   0:00 /usr/lib/systemd/systemd-resolved
-root          87  0.1  0.1  34772 12124 ?        Ss   16:27   0:00 /usr/lib/systemd/systemd-udevd
-root         148  0.0  0.0   2888  1948 ?        Ss   16:27   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
-root         153  0.0  0.0   4472  3084 ?        Ss   16:27   0:00 /usr/sbin/cron -f -P
+root           1  0.7  0.1  24152 15348 ?        Ss   16:32   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  16:32   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   16:32   0:00 init-watcher
+root           7  0.0  0.0   3820  2296 hvc0     Sl+  16:32   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.1  0.2  42476 17580 ?        S<s  16:32   0:00 /usr/lib/systemd/systemd-journald
+systemd+      64  0.0  0.1  22416 14424 ?        Ss   16:32   0:00 /usr/lib/systemd/systemd-resolved
+root          86  0.3  0.1  34904 12184 ?        Ss   16:32   0:00 /usr/lib/systemd/systemd-udevd
+root         157  0.0  0.0   2888  1948 ?        Ss   16:32   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         158  0.0  0.0   4472  3060 ?        Ss   16:32   0:00 /usr/sbin/cron -f -P
 
 === df -h ===
 Filesystem      Size  Used Avail Use% Mounted on
@@ -32,9 +33,10 @@ rootfs          3.8G  3.4M  3.8G   1% /init
 none            3.8G     0  3.8G   0% /dev/shm
 none            3.8G  556K  3.8G   1% /run
 none            3.8G     0  3.8G   0% /run/lock
-none            3.8G   36K  3.8G   1% /run/user
+none            3.8G   32K  3.8G   1% /run/user
 none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
 drivers         448G  115G  333G  26% /usr/lib/wsl/drivers
 none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
 none            3.8G  4.0K  3.8G   1% /mnt/wsl
@@ -43,11 +45,10 @@ none            3.8G  104K  3.8G   1% /mnt/wslg/doc
 none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
 /dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
 tmpfs           3.8G     0  3.8G   0% /tmp
-none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
 C:\             448G  115G  333G  26% /mnt/c
 tmpfs           760M   12K  760M   1% /run/user/1000
 
 === free -h ===
                total        used        free      shared  buff/cache   available
-Mem:           7.4Gi       597Mi       6.5Gi       4.2Mi       545Mi       6.8Gi
+Mem:           7.4Gi       585Mi       6.5Gi       4.2Mi       546Mi       6.8Gi
 Swap:          2.0Gi          0B       2.0Gi
