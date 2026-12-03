@@ -1,0 +1,14 @@
+==========================================
+Name: Ayush Singh | Roll No: 2601060140 | Date: Thu Dec  3 16:35:51 UTC 2026
+==========================================
+CPU Model : AMD Ryzen 7 170 with Radeon Graphics
+CPU Cores : 16
+Memory    : Used 585Mi / Total 7.4Gi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+      1 systemd          0.3
+     86 systemd-udevd    0.1
+    163 networkd-dispat  0.1
+==========================================
+Report generated successfully.
